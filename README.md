@@ -17,14 +17,14 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-signal-dark.svg">
-  <img alt="The last 365 days as a seismograph: 136 contributions on 38 active days, biggest hyperfocus episode 2 days and 14 contributions. Longest streak 9 days, 0 stars, 4 followers, 1 years on GitHub. Languages: JavaScript 41%, CSS 28%, HTML 17%, Python 14%, Dockerfile 0%." src="./assets/adhd-signal-light.svg" width="100%">
+  <img alt="The last 365 days as a seismograph: 161 contributions on 41 active days, biggest hyperfocus episode 6 days and 32 contributions. Longest streak 9 days, 0 stars, 4 followers, 1 years on GitHub. Languages: JavaScript 40%, CSS 26%, HTML 21%, Python 14%, Dockerfile 0%." src="./assets/adhd-signal-light.svg" width="100%">
 </picture>
 </p>
 
 <details>
 <summary><sub>Reading the signal</sub></summary>
 
-- **Seismograph:** one swing of the pen per day of the last 365. The bigger the swing, the busier the day. Orange bands mark hyperfocus episodes, the most intense runs of back-to-back busy days. The biggest, HF-1, ran 2 days and logged 14 contributions.
+- **Seismograph:** one swing of the pen per day of the last 365. The bigger the swing, the busier the day. Orange bands mark hyperfocus episodes, the most intense runs of back-to-back busy days. The biggest, HF-1, ran 6 days and logged 32 contributions.
 - **Time, as experienced:** there are two times, now and not now. The bars under the clock are contributions by weekday (busiest: Fri).
 - **Counters:** longest streak, contributions in the last 12 months, active days, stars, followers and years on GitHub.
 - **Dopamine by source:** language share by bytes across public repositories.
@@ -40,10 +40,10 @@
   <sub>JavaScript · ★ 1</sub>
 - `TAB 02` **[hct_Survival_Prediction](https://github.com/charankrishna-n/hct_Survival_Prediction)**  
   <sub>Python · ★ 1</sub>
-- `TAB 03` **[attendance-tracker](https://github.com/Dev323-bit/attendance-tracker)** · 19/30 of the Aura Utility Challenge: check how many classes you can skip or need to attend  
-  <sub>CSS</sub>
-- `TAB 04` **[expense-tracker](https://github.com/Dev323-bit/expense-tracker)** · 18/30 of the Aura Utility Challenge: a private, in-browser expense tracker with daily budget, reactive mascot and CSV export.  
-  <sub>JavaScript</sub>
+- `TAB 03` **[internship-tracker](https://github.com/Dev323-bit/internship-tracker)** · 26/30 · Aura Utility Suite: a privacy-first internship application tracker that runs in your browser. Built with HTML, CSS and JavaScript.  
+  <sub>HTML</sub>
+- `TAB 04` **[daily-visual-news-agent](https://github.com/Dev323-bit/daily-visual-news-agent)** · AI visual news feed built with Python, Streamlit, and Gemini. Fetches live articles across 28 topics with thumbnails and generates punchy 1-liner captions.  
+  <sub>Python</sub>
 
 <p align="center">
 <picture>
